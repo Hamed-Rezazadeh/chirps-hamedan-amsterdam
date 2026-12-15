@@ -1,0 +1,9 @@
+city,index,min_detectable_pct_per_decade
+Hamedan,PRCP_ALL,10.0
+Hamedan,RR1,10.0
+Hamedan,Rx1day,12.5
+Hamedan,CDD,5.5
+Amsterdam,PRCP_ALL,6.0
+Amsterdam,RR1,4.0
+Amsterdam,Rx1day,6.5
+Amsterdam,CDD,10.5
