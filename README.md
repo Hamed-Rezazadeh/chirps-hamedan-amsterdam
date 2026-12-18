@@ -103,7 +103,7 @@ See the manuscript for full details and limitations.
 
 ## Notes on use of AI tools
 
-Generative AI tools were used for drafting assistance, code development and checking of calculations; see the declaration in the manuscript. The analysis code in this archive was executed on the data above and its outputs were reproduced from a clean copy of the archive.
+Generative AI tools were used solely for language editing and code editing; see the declaration in the manuscript. The analysis code in this archive was executed on the data above and its outputs were reproduced from a clean copy of the archive.
 
 ## License
 
